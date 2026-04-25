@@ -1,0 +1,1 @@
+export const contentOrderCanceledArray = ["No Cancelado", "Cancelado"];
