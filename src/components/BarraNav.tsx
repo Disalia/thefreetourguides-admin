@@ -86,7 +86,7 @@ const BarraNav = ({ visible, setVisible, isMobile }: { visible: boolean, setVisi
             // Desktop view - show logo and logout button
             // Logo
             createMenuItem(
-                <img src={Logo} style={{ height: 35 }} />,
+                <img src={Logo} style={{ height: 65 }} />,
                 'logo',
                 null,
                 undefined,
